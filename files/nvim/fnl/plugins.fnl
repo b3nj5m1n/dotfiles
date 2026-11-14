@@ -129,14 +129,13 @@
   :optional true)
   ; :event "UiEnter"
 
-; [nvim-autopairs](https://github.com/windwp/nvim-autopairs)
-(paq.paq-add "autopairs" "Autopairs"
-  "windwp/nvim-autopairs"
-  :branch "master"
+; [mini.pairs](https://github.com/nvim-mini/mini.pairs)
+(paq.paq-add "mini.pairs" "Autopairs"
+  "nvim-mini/mini.pairs"
   ; :commit "ded1b64e26fcc708837a8391e0f385c4b87ca09b"
   :optional false
-  :config true
-  :event "InsertEnter")
+  :config true)
+  ; :event "InsertEnter")
   ; :module "nvim-autopairs")
 
 ; [vim-repeat](https://github.com/tpope/vim-repeat)

@@ -85,9 +85,6 @@
 (defn leap []
       ((. (require :leap) :add_default_mappings)))
 
-(defn autopairs []
-      ((. (require :nvim-autopairs) :setup)))
-
 (defn nvim-surround []
       ((. (require :nvim-surround) :setup)))
 
