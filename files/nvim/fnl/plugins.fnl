@@ -134,7 +134,14 @@
   "nvim-mini/mini.pairs"
   ; :commit "ded1b64e26fcc708837a8391e0f385c4b87ca09b"
   :optional false
-  :config true)
+  :opts
+    {
+     :mappings
+       {
+         "$" {:action :closeopen
+              :neigh_pattern "^[^%a\\]"
+              :pair "$$"
+              :register {:cr false}}}})
   ; :event "InsertEnter")
   ; :module "nvim-autopairs")
 
